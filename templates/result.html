@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obesity Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="navbar">
+            <h1>Obesity Prediction</h1>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Result Container -->
+    <div class="container">
+        <h2>Prediction Result</h2>
+        <div class="result-box">
+            <p>Your predicted obesity level is: <strong>{{ prediction }}</strong></p>
+            <a href="/" class="btn">Go Back</a>
+        </div>
+    </div>
+</body>
+</html>
